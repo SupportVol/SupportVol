@@ -1,4 +1,4 @@
-# CommunityConnect (SDP GCW)
+# SupportVol (SDP GCW)
 
 The intended software should facilitate the following features,
 
